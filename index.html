@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AutoType is a local-first Windows typing simulator with adjustable speed, realistic pauses, corrections, and a safe in-app preview.">
+  <meta name="theme-color" content="#0b1e33">
+  <title>AutoType — Human-paced typing for Windows</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html" aria-label="AutoType home">
+        <img src="autotype-icon.png" alt="" width="42" height="42">
+        <span>AutoType</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#features" data-en="Features" data-zh="功能">Features</a>
+        <a href="#plans" data-en="Plans" data-zh="版本">Plans</a>
+        <a href="#safety" data-en="Safety" data-zh="安全">Safety</a>
+        <button class="lang-button" id="language-toggle" type="button" aria-label="切换到中文">中文</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span data-en="Windows · Local-first · Version 0.3" data-zh="Windows · 本地优先 · 版本 0.3">Windows · Local-first · Version 0.3</span></div>
+        <h1 data-en="Typing that feels less like a macro." data-zh="不像宏，更像真人的输入节奏。">Typing that feels less like a macro.</h1>
+        <p class="lead" data-en="AutoType types your own text into the active Windows app, with a three-second safety delay, configurable rhythm, realistic word spacing, corrections, and thinking pauses." data-zh="AutoType 会把你提供的文本输入到当前 Windows 应用，并提供 3 秒安全延时、可调节节奏、自然的英文词间停顿、逐键纠正与思考暂停。">AutoType types your own text into the active Windows app, with a three-second safety delay, configurable rhythm, realistic word spacing, corrections, and thinking pauses.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#plans" data-en="Compare plans" data-zh="对比版本">Compare plans</a>
+          <a class="button secondary" href="mailto:dyxiguajun@icloud.com" data-en="Contact developer" data-zh="联系开发者">Contact developer</a>
+        </div>
+        <p class="micro" data-en="Pre-release. Purchasing and downloads are not open yet." data-zh="预发布阶段，购买与下载暂未开放。">Pre-release. Purchasing and downloads are not open yet.</p>
+      </div>
+      <div class="hero-visual" aria-label="AutoType application preview">
+        <div class="icon-halo"><img src="autotype-icon.png" alt="AutoType mascot giving a thumbs-up and holding a keyboard"></div>
+        <div class="app-window" aria-hidden="true">
+          <div class="window-bar"><span></span><span></span><span></span><strong>AutoType</strong></div>
+          <div class="tabs"><b>Text</b><span>Settings</span></div>
+          <div class="demo-input"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="demo-actions"><span>Starts in 3 seconds</span><b>Start · F5</b></div>
+          <div class="demo-status"><span class="pulse"></span>Ready</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Product principles">
+      <div class="shell trust-grid">
+        <div><strong data-en="Local text" data-zh="文本留在本地">Local text</strong><span data-en="Your document content is not uploaded." data-zh="不会上传你的文稿内容。">Your document content is not uploaded.</span></div>
+        <div><strong data-en="Safe preview" data-zh="安全预览">Safe preview</strong><span data-en="Test settings without taking over the keyboard." data-zh="预览设置，不抢占系统键盘。">Test settings without taking over the keyboard.</span></div>
+        <div><strong data-en="Clear control" data-zh="随时可控">Clear control</strong><span data-en="Pause, continue, or terminate a run." data-zh="可以暂停、继续或彻底停止。">Pause, continue, or terminate a run.</span></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="features">
+      <div class="section-heading">
+        <p class="kicker" data-en="A calmer rhythm" data-zh="更自然的节奏">A calmer rhythm</p>
+        <h2 data-en="Built for deliberate, visible typing" data-zh="为可控、可见的输入而设计">Built for deliberate, visible typing</h2>
+        <p data-en="Settings update the built-in preview immediately, so you can tune the feel before applying anything to another app." data-zh="设置修改会立即反映在内置预览中，你可以先调出合适的感觉，再应用到其他应用。">Settings update the built-in preview immediately, so you can tune the feel before applying anything to another app.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-number">01</span><h3 data-en="Human-like pacing" data-zh="真人化节奏">Human-like pacing</h3><p data-en="Type quickly inside English words, then add a natural 0.1–0.5 second beat after spaces." data-zh="英文单词内部更快，空格后的下一个单词自然多停 0.1–0.5 秒。">Type quickly inside English words, then add a natural 0.1–0.5 second beat after spaces.</p></article>
+        <article class="feature-card"><span class="feature-number">02</span><h3 data-en="Keystroke corrections" data-zh="逐键纠正">Keystroke corrections</h3><p data-en="Corrections happen one Backspace at a time, then the intended text is typed back—never a sudden bulk deletion." data-zh="像真人按退格键一样逐字删除，再逐字补回，不会突然大量删除。">Corrections happen one Backspace at a time, then the intended text is typed back—never a sudden bulk deletion.</p></article>
+        <article class="feature-card"><span class="feature-number">03</span><h3 data-en="Thinking moments" data-zh="思考停顿">Thinking moments</h3><p data-en="Optional pauses and correction events are weighted toward natural boundaries such as English spaces." data-zh="可选的思考和纠正事件会更多落在英文空格等自然边界。">Optional pauses and correction events are weighted toward natural boundaries such as English spaces.</p></article>
+        <article class="feature-card"><span class="feature-number">04</span><h3 data-en="Global controls" data-zh="全局控制">Global controls</h3><p data-en="Configure Start, Pause/Continue, Stop, and—on Pro—Show/Hide Window shortcuts." data-zh="可设置开始、暂停/继续、停止，以及进阶版的显示/隐藏窗口快捷键。">Configure Start, Pause/Continue, Stop, and—on Pro—Show/Hide Window shortcuts.</p></article>
+        <article class="feature-card"><span class="feature-number">05</span><h3 data-en="Three-second safety delay" data-zh="3 秒安全延时">Three-second safety delay</h3><p data-en="Every run waits three seconds, helping prevent the start shortcut from leaking into the destination app." data-zh="每次开始都会等待 3 秒，减少启动快捷键残留到目标应用的风险。">Every run waits three seconds, helping prevent the start shortcut from leaking into the destination app.</p></article>
+        <article class="feature-card"><span class="feature-number">06</span><h3 data-en="No hidden telemetry" data-zh="不暗中上传">No hidden telemetry</h3><p data-en="AutoType does not upload document text or crash reports. License activation data is described in the Privacy Policy." data-zh="AutoType 不上传文稿或崩溃报告；授权激活数据会在隐私政策中明确说明。">AutoType does not upload document text or crash reports. License activation data is described in the Privacy Policy.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="plans">
+      <div class="shell">
+        <div class="section-heading narrow">
+          <p class="kicker" data-en="Simple plans" data-zh="简单的版本选择">Simple plans</p>
+          <h2 data-en="Try the core. Unlock the rhythm." data-zh="免费使用核心功能，按需解锁真人化节奏。">Try the core. Unlock the rhythm.</h2>
+        </div>
+        <div class="plans">
+          <article class="plan-card">
+            <div class="plan-top"><div><p class="plan-label" data-en="Free" data-zh="免费版">Free</p><h3>$0</h3></div><span data-en="Core typing" data-zh="核心打字">Core typing</span></div>
+            <ul>
+              <li data-en="Typing speed: 0–500 characters/minute" data-zh="打字速度：0–500 字/分">Typing speed: 0–500 characters/minute</li>
+              <li data-en="Up to 3,000 UTF-8 bytes per run (about 1,000 common Chinese characters)" data-zh="每次最多 3,000 UTF-8 字节（约 1,000 个常用汉字）">Up to 3,000 UTF-8 bytes per run (about 1,000 common Chinese characters)</li>
+              <li data-en="Advanced controls are available in preview" data-zh="进阶设置可在预览中体验">Advanced controls are available in preview</li>
+              <li data-en="The real typing engine ignores advanced preview settings" data-zh="实际打字引擎不会应用进阶预览设置">The real typing engine ignores advanced preview settings</li>
+              <li data-en="Show/Hide Window shortcut is not registered" data-zh="不注册显示/隐藏窗口快捷键">Show/Hide Window shortcut is not registered</li>
+            </ul>
+            <span class="button disabled" data-en="Download coming soon" data-zh="即将开放下载">Download coming soon</span>
+          </article>
+          <article class="plan-card featured">
+            <div class="popular" data-en="One-time purchase" data-zh="一次购买">One-time purchase</div>
+            <div class="plan-top"><div><p class="plan-label">Pro Lifetime</p><h3 data-en="Price at launch" data-zh="价格将在上线前公布">Price at launch</h3></div><span data-en="2 devices" data-zh="2 台设备">2 devices</span></div>
+            <ul>
+              <li data-en="Typing speed: 0–5,000 characters/minute" data-zh="打字速度：0–5,000 字/分">Typing speed: 0–5,000 characters/minute</li>
+              <li data-en="Speed jitter strength and frequency" data-zh="速度抖动强度与频率">Speed jitter strength and frequency</li>
+              <li data-en="Correction strength and frequency" data-zh="纠正强度与频率">Correction strength and frequency</li>
+              <li data-en="Thinking duration and frequency" data-zh="思考时长与频率">Thinking duration and frequency</li>
+              <li data-en="Configurable Show/Hide Window shortcut" data-zh="可配置的显示/隐藏窗口快捷键">Configurable Show/Hide Window shortcut</li>
+              <li data-en="Lifetime right to use the purchased version" data-zh="所购版本可永久使用">Lifetime right to use the purchased version</li>
+            </ul>
+            <a class="button primary full" href="mailto:dyxiguajun@icloud.com?subject=AutoType%20Pro%20launch" data-en="Ask about launch" data-zh="咨询上线计划">Ask about launch</a>
+          </article>
+        </div>
+        <p class="plan-note" data-en="Pro checkout is not active. Final price, supported payment methods, and download details will be shown before sales open." data-zh="进阶版结账尚未开放。正式销售前会明确展示最终价格、支付方式和下载信息。">Pro checkout is not active. Final price, supported payment methods, and download details will be shown before sales open.</p>
+      </div>
+    </section>
+
+    <section class="section shell safety-layout" id="safety">
+      <div class="safety-copy">
+        <p class="kicker" data-en="Use responsibly" data-zh="负责任地使用">Use responsibly</p>
+        <h2 data-en="A typing aid—not a rule-breaking tool" data-zh="它是输入辅助工具，不是规避规则的工具">A typing aid—not a rule-breaking tool</h2>
+        <p data-en="AutoType is intended for writing-rhythm simulation, demonstrations, accessibility workflows, and interface testing with content and systems you are authorized to use." data-zh="AutoType 用于写作节奏模拟、演示、无障碍工作流，以及对你有权使用的内容与系统进行界面测试。">AutoType is intended for writing-rhythm simulation, demonstrations, accessibility workflows, and interface testing with content and systems you are authorized to use.</p>
+        <p data-en="Spam, cheating, harassment, unauthorized automation, and circumventing platform rules are prohibited." data-zh="严禁用于垃圾信息、作弊、骚扰、未经授权的自动化或规避平台规则。">Spam, cheating, harassment, unauthorized automation, and circumventing platform rules are prohibited.</p>
+        <a class="text-link" href="acceptable-use.html" data-en="Read the Acceptable Use Policy →" data-zh="阅读可接受使用政策 →">Read the Acceptable Use Policy →</a>
+      </div>
+      <aside class="note-card">
+        <span class="note-icon">EN</span>
+        <h3 data-en="Before every run" data-zh="每次开始前">Before every run</h3>
+        <p data-en="Switch the system input method to English. This helps preserve half-width ASCII punctuation and prevents a Chinese IME from converting the output." data-zh="请先把系统输入法手动切换为英文，以保持半角 ASCII 标点，并避免中文输入法转换输出。">Switch the system input method to English. This helps preserve half-width ASCII punctuation and prevents a Chinese IME from converting the output.</p>
+      </aside>
+    </section>
+
+    <section class="cta-section">
+      <div class="shell cta-card"><div><p class="kicker" data-en="Independent software" data-zh="独立软件">Independent software</p><h2 data-en="Questions about AutoType?" data-zh="对 AutoType 有疑问？">Questions about AutoType?</h2><p data-en="Contact the developer for product, privacy, licensing, or refund questions." data-zh="产品、隐私、授权或退款问题可直接联系开发者。">Contact the developer for product, privacy, licensing, or refund questions.</p></div><a class="button light" href="mailto:dyxiguajun@icloud.com">dyxiguajun@icloud.com</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><img src="autotype-icon.png" alt="" width="36" height="36"><span>AutoType</span></a><p>© 2026 XiGua_LarryChancen. <span data-en="An independent project." data-zh="独立开发项目。">An independent project.</span></p></div>
+      <div class="footer-links"><a href="privacy.html" data-en="Privacy" data-zh="隐私政策">Privacy</a><a href="terms.html" data-en="Terms" data-zh="用户协议">Terms</a><a href="refund.html" data-en="Refunds" data-zh="退款政策">Refunds</a><a href="acceptable-use.html" data-en="Acceptable use" data-zh="可接受使用">Acceptable use</a><a href="https://github.com/dyxiguajun" rel="me">GitHub</a></div>
+    </div>
+  </footer>
+</body>
+</html>

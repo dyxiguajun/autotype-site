@@ -1,13 +1,29 @@
-# AutoType product site
+<p align="center">
+  <img src="autotype-icon.png" alt="AutoType icon" width="88">
+</p>
 
-Public product and policy website for AutoType 0.3 by XiGua_LarryChancen.
+<h1 align="center">AutoType product site</h1>
 
-This repository contains only static website assets. It does not contain the AutoType application source code or release binaries.
+<p align="center">The public website for AutoType, a Windows typing utility.</p>
 
-## Local preview
+<p align="center">
+  <a href="https://dyxiguajun.github.io/autotype-site/">Live site</a> ·
+  <a href="https://dyxiguajun.github.io/autotype-site/privacy.html">Privacy</a> ·
+  <a href="https://dyxiguajun.github.io/autotype-site/terms.html">Terms</a> ·
+  <a href="https://dyxiguajun.github.io/autotype-site/acceptable-use.html">Acceptable use</a> ·
+  <a href="https://dyxiguajun.github.io/autotype-site/refund.html">Refunds</a>
+</p>
 
-Open `index.html` directly, or serve this directory with any static web server.
+## Preview a change
+
+This repository contains the product page, policy pages, and the assets GitHub Pages serves. Open `index.html` directly or serve the repository root over HTTP.
+
+```sh
+python3 -m http.server --bind 127.0.0.1 8000
+```
+
+Open <http://127.0.0.1:8000/>. When editing landing-page copy, check the English and Chinese text in `index.html` and switch between them in the preview.
 
 ## Publishing
 
-GitHub Pages should publish from the `main` branch and repository root.
+GitHub Pages serves the root of `main` directly. HTML, CSS, and JavaScript are ready to serve as checked in.

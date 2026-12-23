@@ -27,3 +27,7 @@ Open <http://127.0.0.1:8000/>. When editing landing-page copy, check the English
 ## Publishing
 
 GitHub Pages serves the root of `main` directly. HTML, CSS, and JavaScript are ready to serve as checked in.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) covers the original website source code in this repository. It does not license the AutoType application, brand assets, or policy texts. The [Terms of Use](terms.html) for the product are unchanged.

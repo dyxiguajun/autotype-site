@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="autotype-icon.png" alt="AutoType icon" width="88">
+  <img src="autotype-icon.png" alt="AutoType icon" width="64">
 </p>
 
 <h1 align="center">AutoType product site</h1>
@@ -12,6 +12,11 @@
   <a href="https://dyxiguajun.github.io/autotype-site/terms.html">Terms</a> ·
   <a href="https://dyxiguajun.github.io/autotype-site/acceptable-use.html">Acceptable use</a> ·
   <a href="https://dyxiguajun.github.io/autotype-site/refund.html">Refunds</a>
+</p>
+
+<p align="center">
+  <a href="https://dyxiguajun.github.io/autotype-site/"><img src="docs/images/home.webp" alt="AutoType landing page with a language switch, product illustration and links to plans and support" width="840"></a>
+  <br><sub>English landing page · Select <strong>中文</strong> in the header to switch languages.</sub>
 </p>
 
 ## Preview a change

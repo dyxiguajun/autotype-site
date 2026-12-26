@@ -24,6 +24,8 @@ python3 -m http.server --bind 127.0.0.1 8000
 
 Open <http://127.0.0.1:8000/>. When editing landing-page copy, check the English and Chinese text in `index.html` and switch between them in the preview.
 
+To preview the custom error page, open <http://127.0.0.1:8000/404.html> directly. Python’s server shows its own error page for missing URLs. Run `node --test tests/404.test.js` to check that the home link and assets resolve from nested URLs on GitHub Pages and in local previews.
+
 ## Publishing
 
 GitHub Pages serves the root of `main` directly. HTML, CSS, and JavaScript are ready to serve as checked in.

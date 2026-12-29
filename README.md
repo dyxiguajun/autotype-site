@@ -4,7 +4,7 @@
 
 <h1 align="center">AutoType product site</h1>
 
-<p align="center">Explore AutoType for Windows, switch between English and Chinese, and read the product policies.</p>
+<p align="center">Explore AutoType for Windows in English or Chinese and find the product policies.</p>
 
 <p align="center">
   <a href="index.html"><img src="https://img.shields.io/badge/HTML5-BD401E?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML5"></a>
@@ -36,7 +36,7 @@ This repository contains the product page, policy pages, and the assets GitHub P
 python3 -m http.server --bind 127.0.0.1 8000
 ```
 
-Open <http://127.0.0.1:8000/>. When editing landing-page copy, check the English and Chinese text in `index.html` and switch between them in the preview.
+Open <http://127.0.0.1:8000/>. The language switch changes the landing page only. The policy pages show English text and a Chinese summary on the same page. When editing `index.html`, check both languages in the preview.
 
 To preview the custom error page, open <http://127.0.0.1:8000/404.html> directly. Python’s server shows its own error page for missing URLs. Run `node --test tests/404.test.js` to check that the home link and assets resolve from nested URLs on GitHub Pages and in local previews.
 

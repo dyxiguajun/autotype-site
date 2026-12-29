@@ -4,14 +4,23 @@
 
 <h1 align="center">AutoType product site</h1>
 
-<p align="center">The public website for AutoType, a Windows typing utility.</p>
+<p align="center">Explore AutoType for Windows, switch between English and Chinese, and read the product policies.</p>
+
+<p align="center">
+  <a href="index.html"><img src="https://img.shields.io/badge/HTML5-BD401E?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML5"></a>
+  <a href="styles.css"><img src="https://img.shields.io/badge/CSS-5545AA?style=flat&amp;logo=css&amp;logoColor=white" alt="CSS"></a>
+  <a href="script.js"><img src="https://img.shields.io/badge/JavaScript-364154?style=flat&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"></a>
+  <a href=".nojekyll"><img src="https://img.shields.io/badge/GitHub%20Pages-343840?style=flat&amp;logo=githubpages&amp;logoColor=white" alt="GitHub Pages"></a>
+</p>
 
 <p align="center">
   <a href="https://dyxiguajun.github.io/autotype-site/">Live site</a> ·
+  <a href="#preview-a-change">Local preview</a> ·
   <a href="https://dyxiguajun.github.io/autotype-site/privacy.html">Privacy</a> ·
   <a href="https://dyxiguajun.github.io/autotype-site/terms.html">Terms</a> ·
   <a href="https://dyxiguajun.github.io/autotype-site/acceptable-use.html">Acceptable use</a> ·
-  <a href="https://dyxiguajun.github.io/autotype-site/refund.html">Refunds</a>
+  <a href="https://dyxiguajun.github.io/autotype-site/refund.html">Refunds</a> ·
+  <a href="#built-with">Built with</a>
 </p>
 
 <p align="center">
@@ -30,6 +39,14 @@ python3 -m http.server --bind 127.0.0.1 8000
 Open <http://127.0.0.1:8000/>. When editing landing-page copy, check the English and Chinese text in `index.html` and switch between them in the preview.
 
 To preview the custom error page, open <http://127.0.0.1:8000/404.html> directly. Python’s server shows its own error page for missing URLs. Run `node --test tests/404.test.js` to check that the home link and assets resolve from nested URLs on GitHub Pages and in local previews.
+
+## Built with
+
+| Feature | Implementation |
+| --- | --- |
+| Product page | [HTML](index.html) contains both languages. [CSS](styles.css) adapts the layout to smaller screens. |
+| Language switch | [JavaScript](script.js) reads the saved preference and updates the visible labels. |
+| Static hosting | [GitHub Pages](.nojekyll) serves the files directly. The [404 test](tests/404.test.js) checks links from nested URLs. |
 
 ## Publishing
 
